@@ -1,3 +1,5 @@
+* > 
+***
 1.
 The project uses bluetooth communication via an HC-05 bluetooth module to send the commands to the most commonly used microcontroller- Arduino UNO. The robot is powered on a 12V lead acid battery, the ideal voltage for all motors used here.
 The best part is that the mops used were homemade, from old CDs and rags and they clean just perfectly. This is a smaller version so might not be suitable for a large area. There can be tons of other features added, like making it completely autonomous.
