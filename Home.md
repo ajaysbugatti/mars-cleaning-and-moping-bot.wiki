@@ -14,3 +14,5 @@ The moppers have to be placed in the front. Hot glue the motors in such a way th
 7 . Take two pieces of vinil tubing. One will be connected to the inlet of pump to take water from the reservoir  and the second one will be used to take water from the pump to the floor. Adding tubing to the outlet will be done later.
 The water system an be switched on/off via your smartphone just like other controls. 
 8.For the mop geared motors and the water system to be controlled via arduino, there has to be an external circuit as both of them need 12V to run but arduino can only provide a 5V output.so we use whiteboard circuit.
+
+link for video https://drive.google.com/open?id=12x0mLkGaV_WYkWhenTyT5EwVWt9EwGGP
